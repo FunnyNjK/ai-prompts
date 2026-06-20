@@ -1,0 +1,9 @@
+{
+  "//": "Template MCP server config for Claude Code. Remove servers you don't use; fill in real commands/URLs.",
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "."]
+    }
+  }
+}

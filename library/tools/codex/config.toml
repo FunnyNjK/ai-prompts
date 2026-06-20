@@ -1,0 +1,16 @@
+# Template ~/.codex/config.toml — trim to taste.
+
+# Default model and reasoning effort
+model = "gpt-5-codex"
+model_reasoning_effort = "medium"
+
+# Approval policy: "untrusted" | "on-failure" | "on-request" | "never"
+approval_policy = "on-request"
+
+# Sandbox: "read-only" | "workspace-write" | "danger-full-access"
+sandbox_mode = "workspace-write"
+
+# Example MCP server (remove if unused)
+# [mcp_servers.filesystem]
+# command = "npx"
+# args = ["-y", "@modelcontextprotocol/server-filesystem", "."]
