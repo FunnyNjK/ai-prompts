@@ -1,0 +1,17 @@
+# Minimal golangci-lint config. Run with: golangci-lint run
+# Docs: https://golangci-lint.run/usage/configuration/
+run:
+  timeout: 3m
+
+linters:
+  enable:
+    - errcheck      # unchecked errors
+    - govet         # go vet
+    - ineffassign   # unused assignments
+    - staticcheck   # broad correctness/style checks
+    - unused        # unused code
+
+issues:
+  # Don't hide repeated issues; a starter should surface everything.
+  max-issues-per-linter: 0
+  max-same-issues: 0

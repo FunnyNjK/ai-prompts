@@ -1,0 +1,34 @@
+name: CI
+
+# Lint → typecheck → test. EAS build / app-store submission is intentionally out of
+# scope here: it needs an Expo account, EAS credentials, and `eas build` runs on
+# Expo's infra — wire that up separately (see https://docs.expo.dev/eas/) once you
+# have a project set up.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Test
+        run: npm test -- --ci

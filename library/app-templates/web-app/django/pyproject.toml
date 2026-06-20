@@ -1,0 +1,41 @@
+[project]
+name = "django-app"
+version = "0.1.0"
+description = "Server-rendered Django web app"
+requires-python = ">=3.11"
+dependencies = [
+    "django>=5.0,<6.0",
+    "python-dotenv>=1.0",
+    "gunicorn>=22.0",
+    "whitenoise>=6.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-django>=4.8",
+    "ruff>=0.5",
+    "black>=24.0",
+    "factory-boy>=3.3",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["migrations"]
+
+[tool.ruff.lint]
+# pycodestyle (E), pyflakes (F), isort (I), pyupgrade (UP),
+# flake8-bugbear (B), flake8-django (DJ)
+select = ["E", "F", "I", "UP", "B", "DJ"]
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+extend-exclude = "migrations"
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings.dev"
+python_files = ["test_*.py", "*_test.py"]
+addopts = "--reuse-db"
+testpaths = ["."]

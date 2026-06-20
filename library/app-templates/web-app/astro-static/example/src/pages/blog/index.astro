@@ -1,0 +1,32 @@
+---
+import { getCollection } from 'astro:content';
+import { sortPublished } from '../../lib/posts';
+
+// Pull every post, then drop drafts and sort newest-first via a pure helper.
+// Keeping that logic in src/lib/ makes it unit-testable (see tests/posts.test.ts).
+const posts = sortPublished(await getCollection('blog'));
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog</title>
+  </head>
+  <body>
+    <h1>Blog</h1>
+    <ul>
+      {
+        posts.map((post) => (
+          <li>
+            <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+            <p>{post.data.description}</p>
+            <time datetime={post.data.pubDate.toISOString()}>
+              {post.data.pubDate.toLocaleDateString('en-US', { dateStyle: 'medium' })}
+            </time>
+          </li>
+        ))
+      }
+    </ul>
+  </body>
+</html>

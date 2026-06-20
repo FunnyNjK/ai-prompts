@@ -26,4 +26,4 @@ Vite · React · TypeScript (strict) · React Router · TanStack Query · npm.
 - Match existing patterns; small verified steps; run `npm run lint && npm test` before done.
 - Don't add dependencies without flagging them. Don't commit/push unless asked.
 
-(Baselines: see `library/shared/standards/`. For review subagents/commands, add a kit from `library/tools/`.)
+(Engineering baselines: follow your team's coding, testing, security, and API standards.)

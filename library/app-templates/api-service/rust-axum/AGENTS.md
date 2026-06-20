@@ -27,4 +27,4 @@ Rust (stable) · Axum · Tokio · serde · sqlx · built-in `cargo test`.
 - Match existing patterns; small verified steps; run `cargo clippy` + `cargo test` before done.
 - Don't add crates without flagging them. Don't commit/push unless asked.
 
-(Baselines: `library/shared/standards/` — especially api- and security-standards. Review subagents/commands: `library/tools/`.)
+(Engineering baselines: follow your team's coding, testing, security, and API standards.)

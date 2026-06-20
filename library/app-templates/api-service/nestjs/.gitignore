@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Test / coverage
+coverage/
+.nyc_output/
+
+# Environment / secrets
+.env
+.env.*.local
+
+# Prisma (if used) — keep schema, ignore generated client
+# /generated
+
+# Logs & misc
+*.log
+.DS_Store

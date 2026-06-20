@@ -1,0 +1,28 @@
+@model IReadOnlyList<Widget>
+@{
+    ViewData["Title"] = "Widgets";
+}
+
+<h1>Widgets</h1>
+
+<p><a asp-action="Create">Add widget</a></p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Quantity</th>
+            <th>Created</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var widget in Model)
+        {
+            <tr>
+                <td>@widget.Name</td>
+                <td>@widget.Quantity</td>
+                <td>@widget.CreatedAt.ToString("u")</td>
+            </tr>
+        }
+    </tbody>
+</table>

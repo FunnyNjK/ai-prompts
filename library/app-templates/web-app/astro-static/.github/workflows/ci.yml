@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      # Lint depends on a "lint" script you add (see README). Drop this step if you skip ESLint.
+      - name: Lint
+        run: npm run lint
+
+      # astro check is real and built in: type-checks .astro files and content collections.
+      - name: Astro check
+        run: npx astro check
+
+      - name: Build
+        run: npm run build
+
+      # Unit tests depend on a "test" script you add (Vitest is not bundled by default).
+      - name: Unit tests
+        run: npm run test -- --run
+
+  # Optional e2e job. Enable once you have Playwright specs under e2e/.
+  # e2e:
+  #   runs-on: ubuntu-latest
+  #   steps:
+  #     - uses: actions/checkout@v4
+  #     - uses: actions/setup-node@v4
+  #       with:
+  #         node-version: 20
+  #         cache: npm
+  #     - run: npm ci
+  #     - run: npx playwright install --with-deps chromium
+  #     - run: npm run test:e2e

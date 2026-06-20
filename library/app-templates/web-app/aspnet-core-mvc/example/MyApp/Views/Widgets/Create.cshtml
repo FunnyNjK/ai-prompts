@@ -1,0 +1,24 @@
+@model WidgetViewModel
+@{
+    ViewData["Title"] = "Add widget";
+}
+
+<h1>Add widget</h1>
+
+<form asp-action="Create" method="post">
+    <div asp-validation-summary="ModelOnly"></div>
+
+    <div>
+        <label asp-for="Name"></label>
+        <input asp-for="Name" />
+        <span asp-validation-for="Name"></span>
+    </div>
+
+    <div>
+        <label asp-for="Quantity"></label>
+        <input asp-for="Quantity" />
+        <span asp-validation-for="Quantity"></span>
+    </div>
+
+    <button type="submit">Save</button>
+</form>

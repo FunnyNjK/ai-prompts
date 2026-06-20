@@ -1,0 +1,15 @@
+{
+  // Expo ships a base config (expo/tsconfig.base) that wires up the right JSX,
+  // module resolution, and lib settings for React Native. Extend it, then turn on
+  // strict — the base does NOT enable strict for you, and AGENTS.md requires it.
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    // Optional path alias so example/lib & example/hooks can be imported as `@/...`.
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx", ".expo/types/**/*.ts", "expo-env.d.ts"]
+}

@@ -25,4 +25,4 @@ Python 3.12+ · FastAPI · Pydantic v2 · uv · pytest.
 - Match existing patterns; small verified steps; run `ruff` + `pytest` before done.
 - Don't add dependencies without flagging them. Don't commit/push unless asked.
 
-(Baselines: `library/shared/standards/` — especially api- and security-standards. Review subagents/commands: `library/tools/`.)
+(Engineering baselines: follow your team's coding, testing, security, and API standards.)

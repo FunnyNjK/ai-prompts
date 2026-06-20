@@ -24,4 +24,4 @@ Go 1.22+ · Cobra (+ Viper for config).
 - Match existing patterns; small verified steps; run `go vet ./... && go test ./...` before done.
 - Don't add dependencies without flagging them. Don't commit/push unless asked.
 
-(Baselines: `library/shared/standards/`. Review subagents/commands: `library/tools/`.)
+(Engineering baselines: follow your team's coding, testing, security, and API standards.)

@@ -1,0 +1,28 @@
+# Binaries / build output
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/dist/
+
+# Test & coverage artifacts
+*.test
+*.out
+coverage.txt
+coverage.html
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Environment / secrets
+.env
+.env.local
+*.env
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,41 @@
+# .NET build output
+bin/
+obj/
+out/
+
+# Build / publish
+[Dd]ebug/
+[Rr]elease/
+publish/
+*.binlog
+
+# Test results
+[Tt]est[Rr]esult*/
+coverage/
+*.coverage
+*.coveragexml
+*.trx
+
+# User-specific / IDE
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.idea/
+*.swp
+
+# Rider
+**/.idea/**/workspace.xml
+**/.idea/**/tasks.xml
+
+# Secrets — never commit
+*.pfx
+*.key
+appsettings.*.local.json
+secrets.json
+
+# Misc
+*.log
+.DS_Store
+Thumbs.db

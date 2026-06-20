@@ -1,14 +1,22 @@
 # AGENTS.md — ASP.NET Core MVC (C#)
 
 ## Stack
-ASP.NET Core MVC · C# · Razor views · Entity Framework Core · xUnit · .NET CLI.
+ASP.NET Core MVC · C# · **.NET 8 (LTS)** · Razor views · Entity Framework Core (SQLite) · xUnit · .NET CLI.
+(.NET 9 exists as the current STS; this template pins to 8 LTS. Bump `TargetFramework` + SDK images to opt in.)
+
+## Project shape
+A runnable example ships under `example/` — `MyApp` (web) + `MyApp.Tests` (xUnit), tied by `MyApp.sln`.
+Note: `dotnet new mvc` does **not** add EF Core or a test project — those are added separately
+(`dotnet add package Microsoft.EntityFrameworkCore.{Design,Sqlite}`, `dotnet new xunit` +
+`Microsoft.AspNetCore.Mvc.Testing`). See README for the exact commands.
 
 ## Commands
-- Dev: `dotnet run` (or `dotnet watch run`)
-- Build: `dotnet build`
-- Test: `dotnet test` (xUnit)
-- Format: `dotnet format`
-- Migrations: `dotnet ef migrations add <Name>` · `dotnet ef database update`
+- Dev: `dotnet run --project example/MyApp` (or `dotnet watch run`)
+- Build: `dotnet build example/MyApp.sln`
+- Test: `dotnet test example/MyApp.sln` (xUnit)
+- Format: `dotnet format example/MyApp.sln` · check: `dotnet format example/MyApp.sln --verify-no-changes`
+- Migrations: `dotnet ef migrations add <Name> --project example/MyApp` · `dotnet ef database update --project example/MyApp`
+  (requires `dotnet tool install --global dotnet-ef`)
 
 ## Conventions
 - Thin controllers: parse request, call a service, return a result. Business logic lives in `Services/`.
@@ -26,6 +34,7 @@ ASP.NET Core MVC · C# · Razor views · Entity Framework Core · xUnit · .NET 
 
 ## Guardrails
 - Match existing patterns; small verified steps; run `dotnet format && dotnet test` before done.
+- Build treats warnings as errors (analyzers on); keep it clean.
 - Don't add NuGet packages without flagging them. Don't commit/push unless asked.
 
-(Baselines: see `library/shared/standards/`. For review subagents/commands, add a kit from `library/tools/`.)
+(Engineering baselines: follow your team's coding, testing, security, and API standards.)

@@ -1,0 +1,23 @@
+# Minimal, sensible linter set. Run with: golangci-lint run
+run:
+  timeout: 3m
+  tests: true
+
+linters:
+  enable:
+    - errcheck      # unchecked errors
+    - govet         # suspicious constructs
+    - ineffassign   # ineffectual assignments
+    - staticcheck   # broad correctness/simplification checks
+    - unused        # unused code
+    - gofmt         # formatting
+    - goimports     # import grouping/ordering
+    - misspell      # common misspellings
+    - revive        # style/lint (replacement for golint)
+
+issues:
+  exclude-rules:
+    # Tests may be a little looser.
+    - path: _test\.go
+      linters:
+        - errcheck

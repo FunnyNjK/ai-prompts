@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <article>
+    <h1>{{ article.title }}</h1>
+    <p>{{ article.body|linebreaks }}</p>
+  </article>
+  <p><a href="{% url 'web:article_list' %}">Back to list</a></p>
+{% endblock %}

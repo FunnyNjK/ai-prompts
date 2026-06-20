@@ -28,4 +28,4 @@ Node 20+ · NestJS · TypeScript · class-validator · TypeORM/Prisma · Jest.
 - Match existing patterns; small verified steps; run `npm run lint` + `npm test` before done.
 - Don't add dependencies without flagging them. Don't commit/push unless asked.
 
-(Baselines: `library/shared/standards/` — especially api- and security-standards. Review subagents/commands: `library/tools/`.)
+(Engineering baselines: follow your team's coding, testing, security, and API standards.)

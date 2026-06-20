@@ -1,0 +1,9 @@
+# Rust build artifacts
+/target
+
+# Environment / secrets
+.env
+
+# Editor / OS noise
+*.swp
+.DS_Store

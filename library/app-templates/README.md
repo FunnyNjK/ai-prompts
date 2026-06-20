@@ -22,18 +22,28 @@ Starter kits organized by **app type → technology**. Each template gives you a
 
 ## How a template is structured
 
+Each template is a real droppable starter — config you can use as-is plus a minimal, idiomatic example — not just docs:
+
 ```
 app-templates/<type>/<tech>/
-├── README.md     # what it is, recommended layout, stack guidance, how to use
-└── AGENTS.md     # stack-tuned AI context file (works with codex/cursor/windsurf; copy as CLAUDE.md/GEMINI.md for those tools)
+├── README.md                 # what it is, scaffold command, layout, what ships
+├── AGENTS.md                 # stack-tuned AI context (copy as CLAUDE.md/GEMINI.md for those tools)
+├── .gitignore                # stack-appropriate
+├── .github/workflows/ci.yml  # lint → typecheck → test → build
+├── Dockerfile                # where the app is a deployable service
+├── <lint/format + manifest config>   # e.g. pyproject.toml, .editorconfig, .golangci.yml, .prettierrc
+└── example/                  # a minimal module + matching test (reference; never clashes with your scaffold)
 ```
+
+Exact files vary by stack — see each template's "What ships" section. Where the official scaffolder already generates a manifest (Next, Vite, NestJS, .NET, Expo), the template ships a scripts/config *snippet* instead of a competing `package.json`.
 
 ## Use a template
 
-1. Scaffold your project with the stack's own tooling (`create-next-app`, `uv`/`poetry`, `cobra-cli`, `create-expo-app`, …).
+1. Scaffold your project with the stack's own tooling (`create-next-app`, `uv`, `cobra-cli`, `create-expo-app`, …).
 2. Copy the template's `AGENTS.md` into your repo root — it's the stack-tuned context file.
-3. Layer in a tool kit from [`../tools/`](../tools/) for the AI CLI you use (subagents, commands, rules).
-4. Adjust the placeholders to your project's specifics.
+3. Copy the drop-in config (`.gitignore`, `.github/workflows/ci.yml`, `Dockerfile`, lint/format config) and lift what you need from `example/`.
+4. Layer in a tool kit from [`../tools/`](../tools/) for the AI CLI you use (subagents, commands, rules).
+5. Adjust the placeholders to your project's specifics.
 
 ## Adding a template
 

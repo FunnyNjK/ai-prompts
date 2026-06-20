@@ -1,0 +1,3 @@
+# Stable rustfmt options only — keeps `cargo fmt --check` green on stable.
+edition = "2021"
+max_width = 100
