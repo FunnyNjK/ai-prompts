@@ -1,0 +1,14 @@
+{
+  "//": "DRAFT — tailored .claude/settings.json for nucleus-ai. Review before adopting. Destination: nucleus-ai/.claude/settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(npm run typecheck:*)",
+      "Bash(npm test:*)",
+      "Bash(npm run test:*)"
+    ],
+    "deny": []
+  }
+}
