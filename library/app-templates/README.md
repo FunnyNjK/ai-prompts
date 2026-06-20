@@ -19,6 +19,7 @@ Starter kits organized by **app type → technology**. Each template gives you a
 | [cli](cli/) | [go-cobra](cli/go-cobra/) | ✅ built |
 | cli | [python-typer](cli/python-typer/) | ✅ built |
 | [mobile](mobile/) | [react-native](mobile/react-native/) | ✅ built |
+| [desktop](desktop/) | [electron-react](desktop/electron-react/) | ✅ built |
 
 ## How a template is structured
 

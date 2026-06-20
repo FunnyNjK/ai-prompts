@@ -1,0 +1,80 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  # Fast quality gate — runs on every OS so platform-specific type/lint/test
+  # breakage (path casing, line endings, native bindings) surfaces early.
+  check:
+    name: Check (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      # If you ship a native module, the npm ci step compiles it and needs a
+      # node-gyp toolchain. Python is preinstalled on all runners; the C/C++
+      # toolchain is too (MSVC on Windows, Xcode CLT on macOS, gcc on Linux).
+      # Prefer a module with an Electron-ABI prebuild so this stays a no-op.
+      - name: Install
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Test
+        run: npm test
+
+  # Real distributables — `electron-forge make` must run on the target OS
+  # (Squirrel needs Windows, DMG needs macOS, deb/rpm need Linux).
+  make:
+    name: Make (${{ matrix.os }})
+    needs: check
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest, ubuntu-latest]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      # Linux makers (.deb / .rpm) need these system packages.
+      - name: Install Linux packaging deps
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y rpm fakeroot dpkg
+
+      # If you ship a native module: rebuild it against the Electron ABI before
+      # packaging. Forge's packageAfterPrune hook (see README §6) handles this
+      # during `make`; on Windows it requires the MSVC C++ toolchain, which the
+      # windows-latest runner already has. Uncomment if you add a manual step:
+      # - name: Rebuild native module for Electron ABI
+      #   run: npm run rebuild:pty
+
+      - name: Make distributables
+        run: npm run make
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist-${{ matrix.os }}
+          path: out/make/**
+          if-no-files-found: error

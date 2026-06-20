@@ -41,7 +41,7 @@ Personas, prompts, and standards are written **once** here, tool-neutral. The pe
 
 Each template is a real droppable starter: recommended layout, stack-specific guidance, a tuned AI config file, real config (`.gitignore`, CI workflow, Dockerfile, lint/format), and a minimal example module + test.
 
-- `web-app/` · `api-service/` · `cli/` · `mobile/`
+- `web-app/` · `api-service/` · `cli/` · `mobile/` · `desktop/`
 
 ### `overlays/` — UI component-library packs
 

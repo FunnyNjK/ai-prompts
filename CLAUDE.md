@@ -17,7 +17,7 @@ library/
 │   ├── agents/     # 6 review personas (architecture, developer, quality, security, PM, business-analyst)
 │   ├── prompts/    # feature-build, migration, code-review, multi-agent-review, debug, write-tests, document
 │   └── standards/  # coding, testing, api, security, ci-cd, observability, documentation, error-handling, git-workflow, performance
-├── app-templates/  # real starters by app type → technology (web-app, api-service, cli, mobile)
+├── app-templates/  # real starters by app type → technology (web-app, api-service, cli, mobile, desktop)
 ├── overlays/       # UI component-library packs (bootstrap, material-ui, shadcn-ui, syncfusion, tailwind-css, telerik)
 └── doc-templates/  # reusable project docs (ADR, runbook, threat model, release checklist, …)
 ```

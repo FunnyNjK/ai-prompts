@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Electron Forge / Vite build output
+out/
+.vite/
+dist/
+dist-ssr/
+build/
+
+# Native module artifacts (rebuilt per platform/ABI)
+prebuilds/
+*.node
+
+# Test / coverage caches
+coverage/
+*.local
+
+# Env files (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.sw?
