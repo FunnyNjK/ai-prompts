@@ -7,17 +7,17 @@ Starter kits organized by **app type → technology**. Each template gives you a
 | App type | Technology | Status |
 |---|---|---|
 | [web-app](web-app/) | [nextjs-tailwind](web-app/nextjs-tailwind/) | ✅ built |
-| web-app | react-typescript | ◻ planned |
-| web-app | django | ◻ planned |
-| web-app | aspnet-core-mvc | ◻ planned |
-| web-app | astro-static | ◻ planned |
+| web-app | [react-typescript](web-app/react-typescript/) | ✅ built |
+| web-app | [django](web-app/django/) | ✅ built |
+| web-app | [aspnet-core-mvc](web-app/aspnet-core-mvc/) | ✅ built |
+| web-app | [astro-static](web-app/astro-static/) | ✅ built |
 | [api-service](api-service/) | [fastapi](api-service/fastapi/) | ✅ built |
-| api-service | dotnet-aspnet-core | ◻ planned |
-| api-service | go-services | ◻ planned |
-| api-service | rust-axum | ◻ planned |
-| api-service | nestjs | ◻ planned |
+| api-service | [dotnet-aspnet-core](api-service/dotnet-aspnet-core/) | ✅ built |
+| api-service | [go-services](api-service/go-services/) | ✅ built |
+| api-service | [rust-axum](api-service/rust-axum/) | ✅ built |
+| api-service | [nestjs](api-service/nestjs/) | ✅ built |
 | [cli](cli/) | [go-cobra](cli/go-cobra/) | ✅ built |
-| cli | python-typer | ◻ planned |
+| cli | [python-typer](cli/python-typer/) | ✅ built |
 | [mobile](mobile/) | [react-native](mobile/react-native/) | ✅ built |
 
 ## How a template is structured

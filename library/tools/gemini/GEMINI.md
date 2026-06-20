@@ -20,4 +20,4 @@
 - Surface any destructive or irreversible step before doing it.
 
 ## Review personas
-For structured reviews, adopt one of the role specs in `library/shared/agents/` (architecture, developer, quality, security, project-manager, business-analyst). The `/multi-agent-review` command runs them together.
+For structured reviews, invoke one of the namespaced review commands (rendered from the role specs in `library/shared/agents/`): `/review:architecture-reviewer`, `/review:developer-reviewer`, `/review:quality-reviewer`, `/review:security-reviewer`, `/review:project-manager-reviewer`, `/review:business-analyst-reviewer`. These are read-only personas that report findings without modifying files. The `/multi-agent-review` command runs them together.

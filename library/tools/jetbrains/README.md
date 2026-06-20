@@ -8,12 +8,26 @@ JetBrains AI Assistant reads project rules from `.aiassistant/rules/`. Each rule
 
 ```
 .aiassistant/
-└── rules/                # project rules (.md) — engineering baselines, scoped by globs
+└── rules/                # project rules (.md) — engineering baselines + review personas
     ├── foundation.md     # core engineering baseline — applies everywhere (**/*)
     ├── backend.md        # server-side: coding, security, API
     ├── frontend.md       # UI: coding, accessibility
-    └── testing.md        # testing conventions
+    ├── testing.md        # testing conventions
+    │
+    │                     # 6 read-only review personas (invoke manually in chat):
+    ├── architecture-reviewer.md      # senior architect — boundaries, coupling, scalability
+    ├── developer-reviewer.md         # senior developer — readability, complexity, ergonomics
+    ├── quality-reviewer.md           # quality engineer — test posture, coverage, CI gates
+    ├── security-reviewer.md          # appsec engineer — auth, injection, secrets, OWASP
+    ├── project-manager-reviewer.md   # technical PM — delivery risk, release readiness
+    └── business-analyst-reviewer.md  # business analyst — capabilities, workflows, rules
 ```
+
+## Review personas
+
+The six `*-reviewer.md` rules are **read-only review personas**, not coding baselines. Each one frames a single expert lens (architecture, development, quality, security, project management, business analysis), lists its focus areas, and pins a fixed output format. Their operating rules forbid editing, creating, deleting, reformatting, or committing files — they only inspect and report.
+
+Because every rule declares `applyTo: "**/*"`, JetBrains AI Assistant may surface them broadly. Use them **on demand**: open AI Assistant chat, reference the relevant persona (e.g. "act as the security reviewer rule and review this module"), and it will produce the structured review. To run a full multi-perspective pass, invoke each persona in turn. If you only want the personas to apply when explicitly asked, narrow their `applyTo` globs or trim the ones you don't need.
 
 ## Use it
 
@@ -32,3 +46,9 @@ These files render the tool-neutral content in [`../../shared/`](../../shared/) 
 | `.aiassistant/rules/backend.md` | [`shared/standards/`](../../shared/standards/) — coding, security, api |
 | `.aiassistant/rules/frontend.md` | [`shared/standards/`](../../shared/standards/) — coding, accessibility |
 | `.aiassistant/rules/testing.md` | [`shared/standards/testing-standards.md`](../../shared/standards/testing-standards.md) |
+| `.aiassistant/rules/architecture-reviewer.md` | [`shared/agents/architecture-reviewer.md`](../../shared/agents/architecture-reviewer.md) |
+| `.aiassistant/rules/developer-reviewer.md` | [`shared/agents/developer-reviewer.md`](../../shared/agents/developer-reviewer.md) |
+| `.aiassistant/rules/quality-reviewer.md` | [`shared/agents/quality-reviewer.md`](../../shared/agents/quality-reviewer.md) |
+| `.aiassistant/rules/security-reviewer.md` | [`shared/agents/security-reviewer.md`](../../shared/agents/security-reviewer.md) |
+| `.aiassistant/rules/project-manager-reviewer.md` | [`shared/agents/project-manager-reviewer.md`](../../shared/agents/project-manager-reviewer.md) |
+| `.aiassistant/rules/business-analyst-reviewer.md` | [`shared/agents/business-analyst-reviewer.md`](../../shared/agents/business-analyst-reviewer.md) |

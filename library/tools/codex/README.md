@@ -16,6 +16,8 @@ prompts/       # custom prompt commands (also usable as ~/.codex/prompts/)
 2. Merge `config.toml` into `~/.codex/config.toml`.
 3. Drop the `prompts/*.md` into `~/.codex/prompts/` to invoke them as `/feature-build`, `/migration`, etc.
 
+The `prompts/` folder also includes six read-only review personas — `/architecture-reviewer`, `/developer-reviewer`, `/quality-reviewer`, `/security-reviewer`, `/project-manager-reviewer`, `/business-analyst-reviewer` — rendered from `shared/agents/` (Codex has no subagent system, so each persona is an invokable prompt). They report findings without modifying files; `/multi-agent-review` runs them together.
+
 ## Source
 
 Renders [`../../shared/`](../../shared/): prompts come from [`shared/prompts/`](../../shared/prompts/); the review personas Codex invokes live in [`shared/agents/`](../../shared/agents/). Edit shared first.
