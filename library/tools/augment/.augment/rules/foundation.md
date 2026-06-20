@@ -1,5 +1,5 @@
 ---
-type: always
+type: always_apply
 description: "Core engineering baseline — applied to every request"
 ---
 
@@ -20,5 +20,5 @@ description: "Core engineering baseline — applied to every request"
 - Don't add dependencies without flagging them. Don't commit/push unless asked.
 - Surface any destructive or irreversible step before doing it.
 
-## Shared standards
-Full baselines live in `library/shared/standards/` — coding, testing, security, API, ci-cd, observability, documentation. The scoped rules (`backend`, `frontend`, `testing`) render the relevant ones when the work matches.
+## Scoped rules
+This baseline applies to every request. Scoped rules (`backend`, `frontend`, `testing`) attach automatically when the work matches their description, layering topic-specific conventions on top of these.

@@ -1,7 +1,4 @@
----
-description: "Core engineering baseline — applies to every file"
-applyTo: "**/*"
----
+<!-- JetBrains AI Assistant rule. Register in Settings | Tools | AI Assistant | Rules: add this file and set Rule type = Always (this baseline should apply to every chat). -->
 
 # Engineering baseline
 
@@ -20,5 +17,5 @@ applyTo: "**/*"
 - Don't add dependencies without flagging them. Don't commit/push unless asked.
 - Surface any destructive or irreversible step before doing it.
 
-## Shared standards
-Full baselines live in `library/shared/standards/` — coding, testing, security, API, ci-cd, observability, documentation. The scoped rules (`backend`, `frontend`, `testing`) render the relevant ones by file glob.
+## Scoped rules
+This baseline applies everywhere. The companion rules in this folder narrow the focus for specific kinds of work — register `backend.md`, `frontend.md`, and `testing.md` as **By file patterns** rules so they attach only to the relevant files.

@@ -11,7 +11,7 @@
 
 ## Conventions
 - Match existing patterns in the file you're editing.
-- Engineering baselines: coding, testing, security, API (see `library/shared/standards/`).
+- Engineering baselines: coding, testing, security, API — follow your project's standards.
 - <Project-specific do's and don'ts.>
 
 ## Working agreement
@@ -20,4 +20,4 @@
 - Surface any destructive or irreversible step before doing it.
 
 ## Review personas
-For structured reviews, invoke one of the persona prompts in `prompts/`: `/architecture-reviewer`, `/developer-reviewer`, `/quality-reviewer`, `/security-reviewer`, `/project-manager-reviewer`, `/business-analyst-reviewer`. Each is a read-only review role (it reports findings and does not modify files). The `/multi-agent-review` prompt runs them together. Source specs live in `library/shared/agents/`.
+For structured reviews, invoke one of the persona prompts in `prompts/`: `/architecture-reviewer`, `/developer-reviewer`, `/quality-reviewer`, `/security-reviewer`, `/project-manager-reviewer`, `/business-analyst-reviewer`. Each is a read-only review role (it reports findings and does not modify files). The `/multi-agent-review` prompt runs the six `/…-reviewer` prompts in this kit together.

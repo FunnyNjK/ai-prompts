@@ -1,5 +1,5 @@
 ---
-type: auto
+type: agent_requested
 description: "Apply when writing or changing tests — unit, integration, or end-to-end specs."
 ---
 
@@ -13,5 +13,3 @@ description: "Apply when writing or changing tests — unit, integration, or end
 - **Test pyramid:** many unit, fewer integration, few end-to-end. Add a regression test with every bug fix.
 - **Coverage is a signal, not a goal.** Prioritize critical and risky paths over a percentage.
 - **CI runs the full suite** and blocks merge on failure.
-
-Full baseline: `library/shared/standards/testing-standards.md`.

@@ -1,7 +1,4 @@
----
-description: "Read-only senior-architect review persona — invoke manually for an architecture review"
-applyTo: "**/*"
----
+<!-- JetBrains AI Assistant rule. Register in Settings | Tools | AI Assistant | Rules: add this file and set Rule type = Manually. Invoke on demand in chat with `@rule:architecture-reviewer` (or via Add attachment) when you want this review. -->
 
 # Architecture Reviewer
 

@@ -8,3 +8,32 @@
 - **Test pyramid:** many unit, fewer integration, few end-to-end. Add a regression test with every bug fix.
 - **Coverage is a signal, not a goal.** Prioritize critical and risky paths over a percentage.
 - **CI runs the full suite** and blocks merge on failure (see [ci-cd-standards](ci-cd-standards.md)).
+
+## Naming convention
+
+Name the scenario and the expectation, not the function: `method_condition_expectedResult`.
+
+```
+add_withNegativeAmount_throwsValidationError
+parseDate_emptyString_returnsNull
+GET_/orders/{id}_whenMissing_returns404
+```
+
+## Arrange / Act / Assert
+
+Keep the three phases visually separate; one logical assertion per test.
+
+```ts
+test("applyDiscount caps total at zero", () => {
+  // Arrange
+  const cart = new Cart({ subtotal: 50 });
+  // Act
+  cart.applyDiscount({ amount: 80 });
+  // Assert
+  expect(cart.total).toBe(0);
+});
+```
+
+- **Fakes over mocks** where you can — assert on outcomes, not on "was this method called".
+- **No logic in tests** (no loops/conditionals deciding the expected value); spell it out.
+- **One concept per test file** mirrors one unit of production code.

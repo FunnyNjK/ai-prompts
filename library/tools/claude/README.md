@@ -9,7 +9,7 @@ CLAUDE.md              # project context / memory (loaded every session)
 .claude/
 ├── agents/            # subagents — the 6 shared review personas
 ├── commands/          # slash commands — the shared task prompts
-├── skills/            # an example skill
+├── skills/            # skills — e.g. onboard-to-repo (understand an unfamiliar repo)
 └── settings.json      # permissions + project settings
 .mcp.json              # MCP server template (rename/trim as needed)
 ```
@@ -19,7 +19,7 @@ CLAUDE.md              # project context / memory (loaded every session)
 1. Copy `CLAUDE.md`, `.claude/`, and (optionally) `.mcp.json` into your project root.
 2. Edit `CLAUDE.md` — replace the placeholders with your project's real details.
 3. Trim the agents/commands/skills you don't need.
-4. In Claude Code: subagents appear automatically; slash commands are `/feature-build`, `/migration`, `/code-review`, `/multi-agent-review`.
+4. In Claude Code: subagents appear automatically; slash commands are `/feature-build`, `/migration`, `/code-review`, `/multi-agent-review`, `/debug`, `/write-tests`, `/document`. The `onboard-to-repo` skill activates when you ask Claude to get up to speed on an unfamiliar repo.
 
 ## Source
 

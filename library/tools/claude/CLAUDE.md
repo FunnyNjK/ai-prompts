@@ -20,7 +20,7 @@
 
 ## Conventions
 - Follow existing patterns in the file you're editing.
-- Engineering baselines: coding, testing, security, and API standards (see your team's standards or `library/shared/standards/`).
+- Engineering baselines: follow your team's coding, testing, security, and API standards.
 - <Project-specific rules: naming, folder layout, "always/never" do's.>
 
 ## Architecture notes

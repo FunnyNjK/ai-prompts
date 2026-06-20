@@ -14,4 +14,4 @@ globs: "**/{api,server}/**,**/*.{controller,service}.*,**/*.{go,py,rs,cs}"
 - **Watch the hot paths.** No N+1 queries, needless allocations, or blocking I/O where it counts. Rate-limit auth and expensive endpoints.
 - **Migrations are reversible by default.** Surface irreversible/data-destructive steps before running them.
 
-Full baselines: `library/shared/standards/` — coding, api, security.
+These cover the coding, API, and security baselines for server-side work.

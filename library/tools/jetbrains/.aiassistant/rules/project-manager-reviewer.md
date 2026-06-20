@@ -1,7 +1,4 @@
----
-description: "Read-only technical project-manager delivery and project-health review persona — invoke manually"
-applyTo: "**/*"
----
+<!-- JetBrains AI Assistant rule. Register in Settings | Tools | AI Assistant | Rules: add this file and set Rule type = Manually. Invoke on demand in chat with `@rule:project-manager-reviewer` (or via Add attachment) when you want this review. -->
 
 # Project Manager Reviewer
 

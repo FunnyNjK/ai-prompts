@@ -14,4 +14,4 @@ globs: "**/*.{tsx,jsx,vue,svelte,css,scss}"
 - **Don't rely on color alone** to convey meaning; meet WCAG AA contrast and respect reduced-motion preferences.
 - **Format with the project's formatter** and follow the design system / token conventions already in use.
 
-Full baselines: `library/shared/standards/coding-standards.md` (+ accessibility above).
+These apply the coding baseline to UI work, plus the accessibility points above.

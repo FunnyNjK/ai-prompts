@@ -1,7 +1,4 @@
----
-description: "Read-only senior-developer code review persona — invoke manually for a code-quality review"
-applyTo: "**/*"
----
+<!-- JetBrains AI Assistant rule. Register in Settings | Tools | AI Assistant | Rules: add this file and set Rule type = Manually. Invoke on demand in chat with `@rule:developer-reviewer` (or via Add attachment) when you want this review. -->
 
 # Developer Reviewer
 

@@ -1,5 +1,5 @@
 ---
-type: auto
+type: agent_requested
 description: "Apply when working on UI code — components, state, styling, or accessibility (React, Vue, Svelte, CSS)."
 ---
 

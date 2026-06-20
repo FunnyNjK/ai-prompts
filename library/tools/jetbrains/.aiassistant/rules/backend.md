@@ -1,7 +1,4 @@
----
-description: "Server-side conventions — coding, security, API"
-applyTo: "**/{server,api,backend,services}/**/*.{ts,js,py,go,rs,rb,java,cs}"
----
+<!-- JetBrains AI Assistant rule. Register in Settings | Tools | AI Assistant | Rules: add this file and set Rule type = By file patterns, with patterns covering your server code, e.g. `**/{server,api,backend,services}/**/*.ts, **/*.go, **/*.py, **/*.rs, **/*.rb, **/*.java, **/*.cs`. -->
 
 # Backend rules
 

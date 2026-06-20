@@ -1,7 +1,4 @@
----
-description: "Read-only quality-engineer and test-strategy review persona — invoke manually for a testing review"
-applyTo: "**/*"
----
+<!-- JetBrains AI Assistant rule. Register in Settings | Tools | AI Assistant | Rules: add this file and set Rule type = Manually. Invoke on demand in chat with `@rule:quality-reviewer` (or via Add attachment) when you want this review. -->
 
 # Quality Reviewer
 

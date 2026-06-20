@@ -1,7 +1,4 @@
----
-description: "UI conventions — components, styles, accessibility"
-applyTo: "**/*.{tsx,jsx,vue,svelte,css,scss}"
----
+<!-- JetBrains AI Assistant rule. Register in Settings | Tools | AI Assistant | Rules: add this file and set Rule type = By file patterns, with patterns covering your UI code, e.g. `*.tsx, *.jsx, *.vue, *.svelte, *.css, *.scss`. -->
 
 # Frontend rules
 

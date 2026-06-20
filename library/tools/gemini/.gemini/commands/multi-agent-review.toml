@@ -1,15 +1,17 @@
-description = "Run a comprehensive four-perspective review of the repository"
+description = "Run a comprehensive six-perspective review of the repository"
 
 prompt = """
-Run a comprehensive review of this repository from four perspectives. Do not modify production code; if you write files, only create markdown under review/. {{args}}
+Run a comprehensive review of this repository from all six perspectives. Do not modify production code; if you write files, only create markdown under review/. {{args}}
 
 First gather shared context: repo structure, README, build/test/CI config, the stack, and the test/lint/typecheck/build commands.
 
-Then produce four reports, each adopting the matching role spec from library/shared/agents/:
-- Quality engineer → review/qe-findings.md
-- Security engineer → review/security-findings.md
-- Architect → review/architecture-findings.md
-- Project/product manager → review/product-pm-findings.md
+Then produce six reports. For each, run the matching namespaced review command and capture its output to the listed file:
+- /review:developer-reviewer → review/developer-findings.md
+- /review:quality-reviewer → review/qe-findings.md
+- /review:security-reviewer → review/security-findings.md
+- /review:architecture-reviewer → review/architecture-findings.md
+- /review:project-manager-reviewer → review/product-pm-findings.md
+- /review:business-analyst-reviewer → review/ba-findings.md
 
 Severity: Critical | High | Medium | Low. Each finding: title, severity, area, evidence (file:line), what was checked, why it matters, validation, fix, effort, confidence.
 

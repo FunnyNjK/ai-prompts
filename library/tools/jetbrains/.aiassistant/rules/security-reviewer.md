@@ -1,7 +1,4 @@
----
-description: "Read-only application-security static-review persona — invoke manually for a security review"
-applyTo: "**/*"
----
+<!-- JetBrains AI Assistant rule. Register in Settings | Tools | AI Assistant | Rules: add this file and set Rule type = Manually. Invoke on demand in chat with `@rule:security-reviewer` (or via Add attachment) when you want this review. -->
 
 # Security Reviewer
 

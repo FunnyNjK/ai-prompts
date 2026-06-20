@@ -11,7 +11,7 @@
 
 ## Conventions
 - Match existing patterns in the file you're editing.
-- Engineering baselines: coding, testing, security, API (see `.windsurf/rules/` and `library/shared/standards/`).
+- Engineering baselines: coding, testing, security, API (see `.windsurf/rules/`).
 - <Project-specific do's and don'ts.>
 
 ## Working agreement
@@ -20,4 +20,4 @@
 - Surface any destructive or irreversible step before doing it.
 
 ## Review personas
-For structured reviews, adopt one of the role specs in `library/shared/agents/` (architecture, developer, quality, security, project-manager, business-analyst). The `/multi-agent-review` prompt runs them together.
+For structured reviews, adopt one of the role specs in `.windsurf/workflows/` (architecture, developer, quality, security, project-manager, business-analyst) — each runs as `/<role>-reviewer`. The `/multi-agent-review` workflow runs all six together and writes findings under `review/`.

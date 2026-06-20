@@ -15,4 +15,4 @@ globs: "**/*.{test,spec}.*,**/{tests,__tests__}/**,**/*_test.*"
 - **Coverage is a signal, not a goal.** Prioritize critical and risky paths over a percentage.
 - **CI runs the full suite** and blocks merge on failure.
 
-Full baseline: `library/shared/standards/testing-standards.md`.
+These are the testing baselines; apply them alongside the project's own test conventions.

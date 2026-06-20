@@ -1,6 +1,5 @@
 ---
 description: "Core engineering baseline — always applied"
-globs:
 alwaysApply: true
 ---
 
@@ -21,5 +20,5 @@ alwaysApply: true
 - Don't add dependencies without flagging them. Don't commit/push unless asked.
 - Surface any destructive or irreversible step before doing it.
 
-## Shared standards
-Full baselines live in `library/shared/standards/` — coding, testing, security, API, ci-cd, observability, documentation. Scoped rules (`backend`, `frontend`, `testing`) render the relevant ones by file glob.
+## Scoped rules
+The `backend`, `frontend`, and `testing` rules attach automatically by file glob and carry the conventions for those areas — APIs and data access, UI, and tests respectively.

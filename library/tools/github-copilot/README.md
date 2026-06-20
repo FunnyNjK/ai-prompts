@@ -11,10 +11,14 @@ Drop-in configuration for [GitHub Copilot](https://github.com/features/copilot) 
 │   ├── backend.instructions.md
 │   ├── frontend.instructions.md
 │   └── testing.instructions.md
-├── prompts/                    # reusable prompts — run as /feature-build, /migration, /code-review
+├── prompts/                    # reusable prompts — run as /feature-build, /migration, etc.
 │   ├── feature-build.prompt.md
 │   ├── migration.prompt.md
-│   └── code-review.prompt.md
+│   ├── code-review.prompt.md
+│   ├── multi-agent-review.prompt.md
+│   ├── debug.prompt.md
+│   ├── write-tests.prompt.md
+│   └── document.prompt.md
 └── chatmodes/                  # custom chat modes — the 6 shared review personas
     ├── architecture-reviewer.chatmode.md
     ├── developer-reviewer.chatmode.md
@@ -32,7 +36,8 @@ Drop-in configuration for [GitHub Copilot](https://github.com/features/copilot) 
 4. Trim the prompts and chat modes you don't need.
 5. In VS Code (Copilot Chat):
    - Repo and path-scoped instructions apply automatically — enable `github.copilot.chat.codeGeneration.useInstructionFiles`.
-   - Run prompts from the chat box as `/feature-build`, `/migration`, `/code-review`.
+   - Run prompts from the chat box as `/feature-build`, `/migration`, `/code-review`, `/multi-agent-review`, `/debug`, `/write-tests`, `/document`.
+   - `/multi-agent-review` walks through all six review perspectives sequentially (chat modes can't run in parallel) and writes findings under `review/`.
    - Pick a review persona from the chat mode dropdown (Architecture Reviewer, Security Reviewer, etc.).
 
 ## Source

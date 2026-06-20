@@ -20,4 +20,4 @@ description: "Core engineering baseline — always applied"
 - Don't add dependencies without flagging them. Don't commit/push unless asked.
 - Surface any destructive or irreversible step before doing it.
 
-Full baselines: `library/shared/standards/`. Scoped rules (`backend`, `frontend`, `testing`) render the relevant ones by file glob.
+The scoped rules (`backend`, `frontend`, `testing`) attach by file glob and add the conventions relevant to what you're editing.

@@ -14,7 +14,7 @@ prompts/       # custom prompt commands (also usable as ~/.codex/prompts/)
 
 1. Copy `AGENTS.md` into your project root and fill in the placeholders. Codex also reads `~/.codex/AGENTS.md` for global instructions.
 2. Merge `config.toml` into `~/.codex/config.toml`.
-3. Drop the `prompts/*.md` into `~/.codex/prompts/` to invoke them as `/feature-build`, `/migration`, etc.
+3. Drop the `prompts/*.md` into `~/.codex/prompts/` to invoke them as `/feature-build`, `/migration`, `/code-review`, `/debug`, `/write-tests`, `/document`, etc.
 
 The `prompts/` folder also includes six read-only review personas — `/architecture-reviewer`, `/developer-reviewer`, `/quality-reviewer`, `/security-reviewer`, `/project-manager-reviewer`, `/business-analyst-reviewer` — rendered from `shared/agents/` (Codex has no subagent system, so each persona is an invokable prompt). They report findings without modifying files; `/multi-agent-review` runs them together.
 

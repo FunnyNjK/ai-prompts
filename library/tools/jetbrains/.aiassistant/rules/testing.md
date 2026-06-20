@@ -1,7 +1,4 @@
----
-description: "Testing conventions — render of testing standards"
-applyTo: "**/{*.test.*,*.spec.*,*_test.*,tests/**,__tests__/**}"
----
+<!-- JetBrains AI Assistant rule. Register in Settings | Tools | AI Assistant | Rules: add this file and set Rule type = By file patterns, with patterns covering your tests, e.g. `*.test.*, *.spec.*, *_test.*, tests/**, __tests__/**`. -->
 
 # Testing rules
 
@@ -15,5 +12,3 @@ Apply when generating or editing tests.
 - **Test pyramid:** many unit, fewer integration, few end-to-end. Add a regression test with every bug fix.
 - **Coverage is a signal, not a goal.** Prioritize critical and risky paths over a percentage.
 - **CI runs the full suite** and blocks merge on failure.
-
-Full baseline: `library/shared/standards/testing-standards.md`.

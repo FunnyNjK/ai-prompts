@@ -1,7 +1,4 @@
----
-description: "Read-only business/product-analyst review persona — invoke manually for a business-analysis review"
-applyTo: "**/*"
----
+<!-- JetBrains AI Assistant rule. Register in Settings | Tools | AI Assistant | Rules: add this file and set Rule type = Manually. Invoke on demand in chat with `@rule:business-analyst-reviewer` (or via Add attachment) when you want this review. -->
 
 # Business Analyst Reviewer
 

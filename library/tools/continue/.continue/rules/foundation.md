@@ -21,5 +21,4 @@ alwaysApply: true
 - Don't add dependencies without flagging them. Don't commit/push unless asked.
 - Surface any destructive or irreversible step before doing it.
 
-## Shared standards
-Full baselines live in `library/shared/standards/` — coding, testing, security, API, ci-cd, observability, documentation. Scoped rules (`backend`, `frontend`, `testing`) render the relevant ones by file glob.
+Scoped rules (`backend`, `frontend`, `testing`) attach by file glob and add domain-specific conventions on top of this baseline.
