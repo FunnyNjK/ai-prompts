@@ -15,10 +15,11 @@ library/
 │   └── windsurf/ augment/ continue/ jetbrains/          # also maintained
 ├── shared/         # SINGLE SOURCE OF TRUTH — tool-neutral personas, prompts, standards
 │   ├── agents/     # 6 review personas (architecture, developer, quality, security, PM, business-analyst)
-│   ├── prompts/    # feature-build, migration, code-review, multi-agent-review
-│   └── standards/  # coding, testing, api, security, ci-cd, observability, documentation
-├── app-templates/  # starters by app type → technology (web-app, api-service, cli, mobile)
-└── _archive/       # the PREVIOUS unstructured library — reference only, do not maintain or extend
+│   ├── prompts/    # feature-build, migration, code-review, multi-agent-review, debug, write-tests, document
+│   └── standards/  # coding, testing, api, security, ci-cd, observability, documentation, error-handling, git-workflow, performance
+├── app-templates/  # real starters by app type → technology (web-app, api-service, cli, mobile)
+├── overlays/       # UI component-library packs (bootstrap, material-ui, shadcn-ui, syncfusion, tailwind-css, telerik)
+└── doc-templates/  # reusable project docs (ADR, runbook, threat model, release checklist, …)
 ```
 
 Start at [library/README.md](library/README.md); the source-of-truth model is in [library/shared/README.md](library/shared/README.md).
@@ -60,9 +61,9 @@ Each tool reads specific filenames; keep them exact:
 
 - Self-contained drop-ins: a tool folder's files should work when copied alone into a repo (content inlined, not cross-referenced at runtime). The `shared/` link is for *maintainers*, not consumers.
 - Keep content tight and practical; match the tone of the existing `tools/claude/` and `tools/codex/` kits (the references).
-- Don't extend `_archive/` — pull good material out of it, but the new structure is `tools/` + `shared/` + `app-templates/`.
+- Self-contained drop-ins: never put a runtime reference to a `library/` path inside a shipped file — it breaks when a user copies just their folder. (READMEs may use maintainer links.)
 - Windows + PowerShell environment.
 
 ## Git state
 
-Branch `main`. The old root prompt files were archived into `library/_archive/`; the whole `library/` tree is currently **untracked** (not yet committed). Commit/push only when asked.
+Branch `main`. The `library/` tree is committed. The previous unstructured library was kept in `library/_archive/` during the rebuild and removed once its useful content (overlays, doc-templates) was mined — it remains recoverable from git history (commit `55faa4a`). Commit/push only when asked.
